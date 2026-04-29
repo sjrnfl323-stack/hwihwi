@@ -1,0 +1,169 @@
+body {
+    font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    color: #f5f3ee;
+    background: #11100e;
+}
+
+.contact-section,
+.contact-section * {
+    box-sizing: border-box;
+}
+
+.footer-section {
+    width: min(1120px, calc(100% - 40px));
+    margin: 120px auto 80px;
+}
+
+.contact-section {
+    padding: 56px;
+    border: 1px solid rgba(255, 238, 247, 0.34);
+    border-radius: 8px;
+    background:
+        linear-gradient(135deg, rgba(255, 238, 247, 0.22), rgba(255, 255, 255, 0.08)),
+        rgba(255, 255, 255, 0.08);
+    box-shadow: 0 24px 80px rgba(255, 192, 203, 0.14);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+}
+
+.contact-section h5 {
+    margin-bottom: 34px;
+    color: #f8f1e7;
+    font-size: clamp(28px, 4vw, 54px);
+    font-weight: 700;
+    line-height: 1.12;
+}
+
+.contact-box {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.form-align {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 22px;
+    width: 100%;
+}
+
+.input-box,
+.message-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+    width: 100%;
+}
+
+.input-box label,
+.message-box label {
+    color: rgba(245, 243, 238, 0.78);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.input-box input,
+.message-box textarea {
+    width: 100%;
+    min-width: 0;
+    border: 1px solid rgba(245, 243, 238, 0.2);
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.06);
+    color: #fffaf2;
+    font: inherit;
+    outline: none;
+    transition: border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+}
+
+.input-box input {
+    height: 54px;
+    padding: 0 18px;
+}
+
+.message-box textarea {
+    min-height: 170px;
+    padding: 18px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.input-box input::placeholder,
+.message-box textarea::placeholder {
+    color: rgba(245, 243, 238, 0.36);
+}
+
+.input-box input:focus,
+.message-box textarea:focus {
+    border-color: pink;
+    background: rgba(255, 255, 255, 0.09);
+    box-shadow: 0 0 0 4px rgba(255, 207, 115, 0.12);
+}
+
+.input-box input:valid,
+.message-box textarea:valid {
+    border-color: pink;
+}
+
+.send-btn {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 8px;
+}
+
+.send-btn button {
+    min-width: 168px;
+    height: 54px;
+    border: 0;
+    border-radius: 6px;
+    background: #f8f1e7;
+    color: #171512;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+    transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+}
+
+.send-btn button:hover {
+    background: pink;
+    box-shadow: 0 14px 34px rgba(255, 207, 115, 0.18);
+    transform: translateY(-2px);
+}
+
+.send-btn button:active {
+    transform: translateY(0);
+}
+
+.send-btn button:focus-visible {
+    outline: 3px solid rgba(255, 207, 115, 0.45);
+    outline-offset: 4px;
+}
+
+@media (max-width: 760px) {
+    .footer-section {
+        width: min(100% - 28px, 560px);
+        margin: 72px auto 52px;
+    }
+
+    .contact-section {
+        padding: 32px 22px;
+    }
+
+    .contact-section h5 {
+        margin-bottom: 26px;
+    }
+
+    .form-align {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .contact-box {
+        gap: 18px;
+    }
+
+    .send-btn,
+    .send-btn button {
+        width: 100%;
+    }
+}
